@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <form action="#" method="post">
+  <fieldset>
+    <legend>Student Details</legend>
+    <p>
+      <label for="fullname">Full Name</label>
+      <input type="text" id="fullname" name="fullname" required>
+    </p>
+    <p>
+      <label for="email">Email</label>
+      <input type="email" name="email" id="email" required>
+    </p>
+    <p>
+      <label for="password">Password</label>
+      <input type="password" name="password" id="password" required>
+    </p>
+    <p>
+      <label for="dob">Date of Birth</label>
+      <input type="date" name="dob" id="dob" required>
+    </p>
+    <p>Gender</p>
+      <label for="male">Male</label>
+      <input type="radio" name="gender" id="male" required>
+    
+      <label for="female">Female</label>
+      <input type="radio" name="gender" id="female" required>
+    <p>Course</p>
+    <select name="course" id="course" required>
+      <option value="choose">Select a Course</option>
+      <option value="html">HTML</option>
+      <option value="css">CSS</option>
+      <option value="javascript">JavaScript</option>
+    </select>
+    <p>Interests</p>
+    <input type="checkbox" name="frontend" id="frontend">
+    <label for="frontend">Frontend</label>
+    <input type="checkbox" name="backend" id="backend">
+    <label for="backend">Backend</label>
+    <input type="checkbox" name="fullstack" id="fullstack">
+    <label for="fullstack">Fullstack</label>
+    <br>
+    <label for="message">Message</label>
+    <textarea name="message" id="message" cols="30" rows="10" placeholder="Leave a message"></textarea>
+  </fieldset>
+  <button type="submit">Submit</button>
+  <button type="reset">Reset</button>
+  </form>
+</body>
+</html>
