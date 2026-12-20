@@ -1,0 +1,35 @@
+body {
+  font-family: Montserrat, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #4b4547;
+}
+
+.hero {
+  background-image: url("/images/background-01.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+h1, h2, h3 {
+  font-family: Open Sans, sans-serif;
+  font-size: 2rem;
+}
+
+p {
+  font-size: 1.5rem;
+  font-weight: bold;
+  line-height: 1.6;
+  text-align: left;
+  letter-spacing: normal;
+}
+
+a {
+  color: #ee1111;
+  text-transform: lowercase;
+  font-size: 2rem;
+}
+
+section {
+  background-color: rgb(216, 141, 193);
+}
